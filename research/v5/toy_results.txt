@@ -1,0 +1,5 @@
+Local Python execution, synthetic channel model, 2026-12-03
+protect_early 0.713603043
+protect_late 0.188721876
+no_protection 0.750873097
+Three assertions passed. No blockchain or LLM executed.
