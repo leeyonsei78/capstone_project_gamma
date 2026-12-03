@@ -1,0 +1,17 @@
+제목	URL	검토 범위	중복 및 영향
+A Systematic Literature Review of Information Privacy in Blockchain Systems	https://doi.org/10.3390/jcp5030065	본문 일부	기존 목록 중복; 온체인 오프체인 네트워크 구분
+A Privacy-Preserving Data Feed Scheme for Smart Contracts	https://doi.org/10.1587/transinf.2021BCI0001	초록	기존 목록 중복; 보험 실행 결과 추론 이미 연구
+Research on Blockchain Transaction Privacy Protection Methods Based on Deep Learning	https://doi.org/10.3390/fi16040113	본문 일부	감사와 기밀성 통합 이미 연구
+Empirical Evaluation of Privacy Efficiency in Blockchain Networks: Review and Open Challenges	https://doi.org/10.3390/app11157013	본문 일부	정량 평가 프레임워크 이미 연구
+A Transaction-Level Model for Blockchain Privacy	https://eprint.iacr.org/2023/1902	서론 일부	거래 수준 모델 비교 필요
+An Information Hierarchy of Privacy Filters and Odometers	https://arxiv.org/abs/2611.03130	초록	적응형 누적 DP 예산 이미 연구; 프리프린트
+Quantifying Information Flow for Dynamic Secrets	https://www.cs.umd.edu/~mwh/papers/qif-dynamic-secrets-tr.pdf	본문 일부	동적 비밀 및 적응형 관찰 이미 연구
+Quantitative information flow under generic leakage functions and adaptive adversaries	https://doi.org/10.2168/LMCS-11(4:5)2015	초록	유한기간 Bellman 최적화 이미 연구
+Tunable Measures for Information Leakage and Applications to Privacy-Utility Tradeoffs	https://doi.org/10.1109/TIT.2019.2935768	초록	정보 노출과 효용 제약 이미 연구
+On the information leakage of differentially-private mechanisms	https://doi.org/10.3233/JCS-150528	초록	최적 기밀성 효용 절충 이미 연구
+Measuring Information Leakage Using Generalized Gain Functions	https://doi.org/10.1109/CSF.2012.26	초록	민감 속성별 피해 함수 이미 연구
+Information Leakage Games: Exploring Information as a Utility Function	https://arxiv.org/abs/2012.12060	초록	공격자 방어자 최적 전략 이미 연구
+A Game-Theoretic Approach to Information-Flow Control via Protocol Composition	https://pmc.ncbi.nlm.nih.gov/articles/PMC7512901/	초록	순차 프로토콜 조합 및 정책 가시성 이미 연구
+An axiomatization of information flow measures	https://trustworthy.systems/publications/papers/Alvim_KMMPS_19.pdf	서론 일부	누출 지표 선택 근거 필요
+When not all bits are equal: worth-based information flow	https://www2.math.upenn.edu/~msalvim/papers/nabae-TechRep.pdf	초록	피해 가중치 자체는 신규 아님
+Refinement Orders for Quantitative Information Flow and Differential Privacy	https://doi.org/10.3390/jcp1010004	본문 일부	DP와 QIF 구분
