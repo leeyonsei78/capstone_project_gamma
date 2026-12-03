@@ -1,0 +1,9 @@
+연도	논문 제목	DOI	확인된 기여	중복 위험(예비)	확인 수준	후속 검증	원문 링크
+2022	A novel insurance claim blockchain scheme based on zero-knowledge proof technology	10.1016/j.comcom.2022.08.007	가입·청구 ZKP 및 동형암호	높음	초록	반복 업무 결합 및 적응 정책 전문 확인	https://doi.org/10.1016/j.comcom.2022.08.007
+2026	Privacy-Preserving Health Insurance Eligibility Verification on Blockchain Using zk-SNARKs	10.3390/cryptography10050066	청구 자격·nullifier·반복 익명성 감소	높음	본문 일부	지급 및 업무 간 결합 범위 비교	https://doi.org/10.3390/cryptography10050066
+2026	Zero-Knowledge Proof Enabled Blockchain Smart Contracts for Efficient Health Insurance System	10.1002/cpe.70607	ZKP·ABE·서명·비용 평가	높음	초록	적응 정책 여부 확인	https://doi.org/10.1002/cpe.70607
+2025	Privacy-Preserving Blockchain-Enabled Parametric Insurance via Remote Sensing and IoT	10.1109/TSC.2025.3570857	청구·데이터 출처 검증	높음	초록	일반화 실험 비교	https://doi.org/10.1109/TSC.2025.3570857
+2025	Privacy-Preserving Insurance Framework using Zero-Knowledge Proofs and Secure Multi-Party Computation	10.1109/ICSSAS66150.2025.11081034	보험료·청구·환급 및 지급 보호	높음	초록	거래 유형 간 노출 측정 방법 전문 확인	https://doi.org/10.1109/ICSSAS66150.2025.11081034
+2022	A Privacy-Preserving Data Feed Scheme for Smart Contracts	10.1587/transinf.2021BCI0001	오라클 및 실행 결과 기밀성	높음	본문 일부	상태 전이 및 적응 정책 비교	https://doi.org/10.1587/transinf.2021BCI0001
+2023	Novel Blockchain and Zero-Knowledge Proof Technology-Driven Car Insurance	10.3390/electronics12183869	자동차보험 승인 및 청구 기밀성	중간	본문 일부	보험업무 범위 비교	https://doi.org/10.3390/electronics12183869
+2025	A Systematic Literature Review of Information Privacy in Blockchain Systems	10.3390/jcp5030065	온체인·오프체인·네트워크 기밀성 분류	중간	초록	참고문헌 역추적	https://doi.org/10.3390/jcp5030065
