@@ -1,0 +1,27 @@
+{
+  "greedy": {
+    "n": 300,
+    "failures": 123,
+    "mean_expected_mi": 0.512446698999973
+  },
+  "reserve_greedy": {
+    "n": 300,
+    "failures": 0,
+    "mean_expected_mi": 0.5812806326697842
+  },
+  "terminal_mpc2": {
+    "n": 300,
+    "failures": 0,
+    "mean_expected_mi": 0.5390914849272858
+  },
+  "scrp2": {
+    "n": 300,
+    "failures": 0,
+    "mean_expected_mi": 0.5390914849272858
+  },
+  "exact_dp": {
+    "n": 300,
+    "failures": 0,
+    "mean_expected_mi": 0.5005949988204399
+  }
+}
