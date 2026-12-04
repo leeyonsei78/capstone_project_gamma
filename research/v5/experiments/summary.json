@@ -1,0 +1,37 @@
+{
+  "greedy": {
+    "n": 300,
+    "feasible": 32,
+    "mean_gap": 0.09702386564478772,
+    "max_gap": 0.6391684450092198,
+    "optimal": 22
+  },
+  "mpc3": {
+    "n": 300,
+    "feasible": 208,
+    "mean_gap": 0.0880239766441336,
+    "max_gap": 0.797499842170748,
+    "optimal": 126
+  },
+  "reserve_greedy": {
+    "n": 300,
+    "feasible": 300,
+    "mean_gap": 0.1260686059049532,
+    "max_gap": 0.797499842170748,
+    "optimal": 158
+  },
+  "scrp3": {
+    "n": 300,
+    "feasible": 300,
+    "mean_gap": 0.01590685372574386,
+    "max_gap": 0.6378693672299304,
+    "optimal": 273
+  },
+  "exact": {
+    "n": 300,
+    "feasible": 300,
+    "mean_gap": 0,
+    "max_gap": 0,
+    "optimal": 300
+  }
+}
